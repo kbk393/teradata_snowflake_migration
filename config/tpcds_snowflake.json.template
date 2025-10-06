@@ -1,0 +1,10 @@
+{
+  "snowflake": {
+    "account": "<account>",
+    "user": "<user>",
+    "password": "<password>",
+    "warehouse": "<warehouse>",
+    "database": "<database>",
+    "schema": "<schema>"
+  }
+}

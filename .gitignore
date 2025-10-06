@@ -1,0 +1,7 @@
+venv/
+config/tpch_snowflake.json
+config/tpcds_snowflake.json
+logs/*.json
+logs/*.csv
+logs/*.log
+.env
